@@ -193,6 +193,7 @@ The unglamorous half of consulting: time, invoices, books, and files. These keep
 | [Kimai](https://www.kimai.org/en/) | Time tracking by client and project that exports to invoice line items with no per-seat pricing. | Self-hosted, open source |
 | [Nextcloud](https://nextcloud.com/) | Files, calendar, contacts, and a web office on your own server, the default answer to client file sharing. | Self-hosted, open source |
 | [ONLYOFFICE Docs](https://www.onlyoffice.com/) | Document editing that embeds in Nextcloud or your own app, free for the community server. | Free community edition |
+| [Receipt Edit](https://receiptedit.com/invoice-generator) | No-signup invoice and receipt generator that downloads a PDF. | Free tier, no card |
 | [Wave](https://www.waveapps.com/) | Free accounting and invoicing for Canadian and US small businesses; you pay only payment processing fees. | Free tier, no card |
 
 ## Contributing
